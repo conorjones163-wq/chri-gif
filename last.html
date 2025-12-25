@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Merry Christmas  ✨</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&family=Quicksand:wght@300;400;500;600&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            /* Deep Christmas Night Gradient */
+            background: linear-gradient(135deg, #0f2027 0%, #203a43 50%, #2c5364 100%);
+            font-family: 'Quicksand', sans-serif;
+            overflow-x: hidden;
+            color: #fff;
+            position: relative;
+        }
+
+        /* Snow Effect */
+        .snow-layer {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI1IiBoZWlnaHQ9IjUiPgo8Y2lyY2xlIGN4PSIyLjUiIGN5PSIyLjUiIHI9IjIuNSIgZmlsbD0iI2ZmZiIvPgo8L3N2Zz4=');
+            animation: snow 10s linear infinite;
+            opacity: 0.3;
+            pointer-events: none;
+            z-index: 1;
+        }
+        
+        @keyframes snow {
+            0% { background-position: 0 0; }
+            100% { background-position: 100px 500px; }
+        }
+
+        /* Welcome Section */
+        .welcome {
+            text-align: center;
+            padding: 4rem 2rem;
+            position: relative;
+            z-index: 3;
+        }
+
+        .welcome h1 {
+            font-family: 'Mountains of Christmas', cursive;
+            font-size: 4.5rem;
+            color: #c41e3a; /* Red */
+            text-shadow: 2px 2px 0px #fff, 0 0 20px rgba(196, 30, 58, 0.8);
+            animation: fadeInScale 2s ease;
+        }
+
+        .welcome p {
+            font-size: 1.3rem;
+            max-width: 600px;
+            margin: 1.5rem auto;
+            line-height: 1.6;
+            color: #ecf0f1;
+            animation: fadeIn 2s ease 0.5s both;
+        }
+
+        /* Memory Cards */
+        .memory-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            z-index: 3;
+            position: relative;
+        }
+
+        .memory-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 20px;
+            padding: 1.5rem;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .memory-card:hover {
+            transform: translateY(-10px) scale(1.02);
+            background: rgba(255, 255, 255, 0.15);
+            border-color: #ffd700; /* Gold highlight */
+        }
+
+        .memory-img {
+            width: 100%;
+            height: 450px;
+            object-fit: cover;
+            border-radius: 15px;
+            margin-bottom: 1rem;
+            border: 2px solid #fff;
+        }
+
+        .memory-date {
+            font-family: 'Mountains of Christmas', cursive;
+            color: #ffd700; /* Gold text */
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .memory-caption {
+            font-size: 1rem;
+            line-height: 1.5;
+            color: #ddd;
+        }
+
+        /* Final Message Section */
+        .final-message {
+            text-align: center;
+            padding: 4rem 2rem;
+            margin-top: 3rem;
+            position: relative;
+            z-index: 3;
+        }
+
+        .final-message h2 {
+            font-family: 'Mountains of Christmas', cursive;
+            font-size: 3.5rem;
+            color: #fff;
+            margin-bottom: 2rem;
+            text-shadow: 0 0 10px #c41e3a;
+        }
+
+        .goodbye-btn {
+            display: inline-block;
+            padding: 1rem 3rem;
+            font-size: 1.3rem;
+            background: linear-gradient(45deg, #c41e3a, #800000);
+            color: white;
+            border: 2px solid #ffd700;
+            border-radius: 50px;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            box-shadow: 0 0 20px rgba(196, 30, 58, 0.6);
+            font-family: 'Mountains of Christmas', cursive;
+        }
+
+        .goodbye-btn:hover {
+            transform: translateY(-5px);
+            background: linear-gradient(45deg, #165b33, #0e4d2b); /* Green on hover */
+        }
+
+        @keyframes fadeInScale {
+            0% { opacity: 0; transform: scale(0.8); }
+            100% { opacity: 1; transform: scale(1); }
+        }
+
+        @keyframes fadeIn {
+            0% { opacity: 0; }
+            100% { opacity: 1; }
+        }
+
+        @media (max-width: 768px) {
+            .welcome h1 { font-size: 3rem; }
+            .memory-container { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="snow-layer"></div>
+
+<section class="welcome">
+        <h1>The Magic of You</h1>
+        <p>My Christmas wish is simply your happiness. Here are just a few reasons why you are so special ...</p>
+    </section>
+
+    <div class="memory-container">
+        <div class="memory-card">
+            <img src="./d12.jpg" alt="Memory 1" class="memory-img">
+            <div class="memory-date">The Way You Smile</div>
+            <div class="memory-caption">You truly light up the room. I’m so lucky to talk to you.. ❤️</div>
+        </div>
+        <div class="memory-card">
+            <img src="./d2.jpeg" alt="Memory 2" class="memory-img">
+            <div class="memory-date">Your Happiness</div>
+            <div class="memory-caption">
+                Seeing you happy is the best gift I could ask for. Here's to a Christmas filled with your beautiful smiles. 😊💕
+            </div>
+        </div>
+        <div class="memory-card">
+            <img src="./d3.jpeg" alt="Memory 3" class="memory-img">
+            <div class="memory-date">Beautiful Soul</div>
+            <div class="memory-caption">Keep being the amazing girl you are. Merry Christmas, Liv! 🌸💖</div>
+        </div>
+    </div>
+
+    <section class="final-message">
+        <h2>My Best Christmas Wish 🎄</h2>
+        <br>
+        <h2>May this Christmas be the start of a year full of happiness and success.</h2>
+        <p style="color: #ddd; max-width: 600px; margin: 0 auto 2rem;">
+            
+        </p>
+        <a href="#" class="goodbye-btn">Merry Christmas 🎄</a>
+    </section>
+</body>
+</html>

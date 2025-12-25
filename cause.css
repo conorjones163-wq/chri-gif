@@ -1,0 +1,172 @@
+@import url('https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&family=Comic+Neue:wght@700&family=Quicksand:wght@500&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    /* Snow White to Soft Red Gradient */
+    background: linear-gradient(-45deg, #f0f2f0, #ffefef, #e6ffe6);
+    background-size: 400% 400%;
+    animation: gradientBG 15s ease infinite;
+    font-family: 'Quicksand', sans-serif;
+    overflow-x: hidden;
+    padding: 2rem;
+}
+
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+}
+
+h1 {
+    font-family: 'Mountains of Christmas', cursive;
+    font-size: 3.5rem;
+    color: #c41e3a; /* Christmas Red */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+    margin-bottom: 2rem;
+    animation: bounce 2s ease infinite;
+}
+
+.reason-card {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 20px;
+    padding: 2rem;
+    margin: 1.5rem auto;
+    max-width: 600px;
+    box-shadow: 0 5px 15px rgba(196, 30, 58, 0.15);
+    border: 2px solid #ffd700; /* Gold Border */
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+}
+
+.reason-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(196, 30, 58, 0.3);
+}
+
+.reason-text {
+    font-size: 1.3rem;
+    color: #2c3e50;
+    margin-bottom: 1rem;
+    position: relative;
+    z-index: 2;
+}
+
+.gif-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.95);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.3s;
+    z-index: 1;
+}
+
+.gif-overlay img {
+    max-width: 80%;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.reason-card:hover .gif-overlay {
+    opacity: 1;
+}
+
+.shuffle-button {
+    background: linear-gradient(45deg, #165b33, #1a472a); /* Green Button */
+    border: 2px solid #ffd700;
+    border-radius: 50px;
+    padding: 1rem 2rem;
+    font-size: 1.2rem;
+    color: white;
+    margin: 2rem 0;
+    cursor: pointer;
+    transition: transform 0.3s;
+    font-family: 'Comic Neue', cursive;
+    box-shadow: 0 5px 15px rgba(22, 91, 51, 0.4);
+}
+
+.shuffle-button.story-mode {
+    background: linear-gradient(45deg, #c41e3a, #ff0000); /* Red on finish */
+    transform: scale(1.1);
+    box-shadow: 0 0 20px #ffd700;
+}
+
+.shuffle-button:hover {
+    transform: scale(1.1);
+}
+
+.ending-section {
+    margin-top: 4rem;
+    padding: 2rem;
+    text-align: center;
+}
+
+.ending-text {
+    font-family: 'Mountains of Christmas', cursive;
+    font-size: 2.5rem;
+    color: #c41e3a;
+    margin-bottom: 2rem;
+    opacity: 0;
+    transform: translateY(20px);
+}
+
+.teddy-hug {
+    width: 250px;
+    margin: 0 auto;
+    transform: scale(0);
+    border-radius: 15px;
+    overflow: hidden;
+    border: 4px solid #ffd700;
+}
+
+.teddy-hug img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.reason-counter {
+    font-size: 1rem;
+    color: #c41e3a;
+    margin-top: 1rem;
+    font-weight: bold;
+}
+
+.floating {
+    position: fixed;
+    pointer-events: none;
+    z-index: 0;
+}
+
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+@media (max-width: 768px) {
+    h1 { font-size: 2rem; }
+    .reason-card { margin: 1rem; }
+    .reason-text { font-size: 1rem; }
+}
